@@ -28,6 +28,7 @@ e qui raccolgo i progetti che sviluppo nel tempo libero.
 | Progetto | Descrizione | Tecnologie |
 |---|---|---|
 | [**Ngmusic**](https://github.com/giuseppenugara/ngmusic) · [▶ prova online](https://giuseppenugara.github.io/ngmusic/) | Lettore musicale per la libreria locale, in un solo file HTML, senza server né account | JavaScript, File System Access API, IndexedDB |
+| [**Omnia**](https://github.com/giuseppenugara/omnia) · [▶ prova online](https://giuseppenugara.github.io/omnia/) | Cassaforte digitale cifrata per password e note riservate, senza server né cloud obbligatorio | JavaScript, Web Crypto API (AES-GCM 256, PBKDF2 600k), File System Access API |
 
 *Altri progetti in arrivo: un CRM desktop in Python, strumenti per l'autopubblicazione di libri e agende per reMarkable.*
 
